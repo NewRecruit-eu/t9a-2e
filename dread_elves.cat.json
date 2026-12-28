@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "ebb9-03a9-3d94-133f",
   "name": "Dread Elves",
-  "revision": 348,
+  "revision": 349,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -3342,6 +3342,20 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "1b19-8620-131a-6fb3",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "c875-bc05-ddf9-1a08",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -4705,6 +4719,20 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "06f1-9342-ae9d-e8eb",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "20e6-7fb5-e067-2d65",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -5820,6 +5848,20 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "6073-c42b-8f57-9c31",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "aee5-e273-5ee8-272d",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -8725,6 +8767,20 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "4941-6bc8-ae8f-0522",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "40df-0a8e-1403-d6f5",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],

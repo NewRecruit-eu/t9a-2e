@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "fa06-a847-3ea6-bfa1",
   "name": "Sylvan Elves",
-  "revision": 331,
+  "revision": 332,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -3698,7 +3698,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "59fe-2fea-20be-13dd",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "6d70-5132-832a-aea1",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "942e-7126-f8e9-ab85",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -3786,7 +3808,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "de73-f0f0-1b0a-7f5d",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "72e7-fc77-dca3-0074",
+          "name": "Great Elk",
+          "hidden": true,
+          "targetId": "e928-6b0e-53f7-1605",
+          "primary": false
+         },
+         {
+          "id": "5d63-eebe-b23a-f569",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -5161,7 +5205,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "eca3-1d7f-1650-429f",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "b1c5-bfc7-fe08-41c3",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "397d-04a4-5c0e-b5ab",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -5249,7 +5315,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "fc3c-8294-9bf7-4316",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "5369-1fe5-16cf-35fe",
+          "name": "Great Elk",
+          "hidden": true,
+          "targetId": "e928-6b0e-53f7-1605",
+          "primary": false
+         },
+         {
+          "id": "8a46-020a-1609-376d",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -6730,7 +6818,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "b1a4-604f-2bec-20cc",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "a3f2-98c8-6c06-2bb9",
+          "name": "Elven Horse",
+          "hidden": true,
+          "targetId": "5b25-8536-d1dc-4a90",
+          "primary": false
+         },
+         {
+          "id": "af00-51be-6f82-4720",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],

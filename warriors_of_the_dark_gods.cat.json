@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "6cb9-ed0e-fd85-e972",
   "name": "Warriors of the Dark Gods",
-  "revision": 357,
+  "revision": 358,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -5097,7 +5097,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "1008-211a-e7ad-b60b",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "8b05-049c-0e5e-2a16",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -7896,7 +7911,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "01c6-0824-dc2a-663c",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "7f0c-6a3d-54a2-1e04",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -10082,7 +10112,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "637d-8d77-6827-479d",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "0751-c228-c737-5b97",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],

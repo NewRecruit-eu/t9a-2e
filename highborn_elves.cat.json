@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "33cb-5287-390c-ec80",
   "name": "Highborn Elves",
-  "revision": 356,
+  "revision": 357,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -3945,9 +3945,136 @@
           "includeChildForces": false,
           "shared": true,
           "percentValue": false
+         },
+         {
+          "id": "910e-fcba-08c9-e169",
+          "field": "selections",
+          "scope": "roster",
+          "value": 0,
+          "type": "max",
+          "includeChildSelections": true,
+          "includeChildForces": true,
+          "shared": true,
+          "percentValue": false,
+          "childId": "9488-563b-ff6e-3ad6"
          }
         ],
-        "modifiers": [],
+        "modifiers": [
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "d47d-1158-4f34-8c74",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "9298-9ce0-adb7-4195",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "761a-4d93-709e-bd15",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "299f-3d3f-e69e-4549",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "7c73-bd7d-4b89-2c86",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "721d-0708-ea7f-732d",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         }
+        ],
         "profiles": [
          {
           "id": "f30a-45f0-ec51-71bb",
@@ -4003,10 +4130,26 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "3dd3-69f5-8e87-bab2",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "5ad3-70c6-e972-8267",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
+        "comment": "restriction: Cannot be taken with Order of the Fiery Heart. Cannot be taken with Fleet Officer. Cannot be taken with Royal Huntsman. Cannot be taken with Master of Canreig Tower. Cannot be taken with High Warden of the Flame. Cannot be taken with Queen's Companion.",
         "sortIndex": 1,
         "collective": true
        }
@@ -5898,9 +6041,136 @@
           "includeChildForces": false,
           "shared": true,
           "percentValue": false
+         },
+         {
+          "id": "1ab0-9294-999b-abb2",
+          "field": "selections",
+          "scope": "roster",
+          "value": 0,
+          "type": "max",
+          "includeChildSelections": true,
+          "includeChildForces": true,
+          "shared": true,
+          "percentValue": false,
+          "childId": "9488-563b-ff6e-3ad6"
          }
         ],
-        "modifiers": [],
+        "modifiers": [
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "d47d-1158-4f34-8c74",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "9298-9ce0-adb7-4195",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "761a-4d93-709e-bd15",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "299f-3d3f-e69e-4549",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "7c73-bd7d-4b89-2c86",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "721d-0708-ea7f-732d",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         }
+        ],
         "profiles": [
          {
           "id": "f294-1a99-a88b-8545",
@@ -5956,10 +6226,26 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "5424-9226-e27a-ce21",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "893e-7f98-edc9-1f58",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
+        "comment": "restriction: Cannot be taken with Order of the Fiery Heart. Cannot be taken with Fleet Officer. Cannot be taken with Royal Huntsman. Cannot be taken with Master of Canreig Tower. Cannot be taken with High Warden of the Flame. Cannot be taken with Queen's Companion.",
         "sortIndex": 1,
         "collective": true
        }
@@ -7997,9 +8283,136 @@
           "includeChildForces": false,
           "shared": true,
           "percentValue": false
+         },
+         {
+          "id": "b10e-a5ad-fa25-f216",
+          "field": "selections",
+          "scope": "roster",
+          "value": 0,
+          "type": "max",
+          "includeChildSelections": true,
+          "includeChildForces": true,
+          "shared": true,
+          "percentValue": false,
+          "childId": "9488-563b-ff6e-3ad6"
          }
         ],
-        "modifiers": [],
+        "modifiers": [
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "d47d-1158-4f34-8c74",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "9298-9ce0-adb7-4195",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "761a-4d93-709e-bd15",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "299f-3d3f-e69e-4549",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "7c73-bd7d-4b89-2c86",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "hidden",
+          "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "721d-0708-ea7f-732d",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         }
+        ],
         "profiles": [
          {
           "id": "dec9-0c1e-f2df-28d6",
@@ -8055,10 +8468,26 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "71da-b686-6688-d297",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "769f-ef57-3634-99e1",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
+        "comment": "restriction: Cannot be taken with Order of the Fiery Heart. Cannot be taken with Fleet Officer. Cannot be taken with Royal Huntsman. Cannot be taken with Master of Canreig Tower. Cannot be taken with High Warden of the Flame. Cannot be taken with Queen's Companion.",
         "sortIndex": 1,
         "collective": true
        }

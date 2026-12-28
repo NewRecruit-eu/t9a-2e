@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "d827-ed72-b72d-32ff",
   "name": "Empire of Sonnstahl",
-  "revision": 331,
+  "revision": 332,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -3056,6 +3056,20 @@
           "hidden": true,
           "targetId": "a239-5b8c-d88f-6e34",
           "primary": false
+         },
+         {
+          "id": "fbe6-0efe-38f2-1b43",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "9e47-54fd-a6c8-296d",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -4561,6 +4575,20 @@
           "hidden": true,
           "targetId": "a239-5b8c-d88f-6e34",
           "primary": false
+         },
+         {
+          "id": "9e95-0809-e19b-5b1e",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "d98d-c523-0dd2-c07f",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -5514,6 +5542,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "8175-b84c-16ed-3118",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -7027,40 +7062,8 @@
       "id": "3496-345d-da96-db8f",
       "name": "Options",
       "hidden": false,
-      "constraints": [
-       {
-        "id": "3a13-da4b-4d3e-7edc",
-        "field": "selections",
-        "scope": "parent",
-        "value": 1,
-        "type": "min",
-        "includeChildSelections": false,
-        "includeChildForces": false,
-        "shared": true,
-        "percentValue": false
-       }
-      ],
-      "modifiers": [
-       {
-        "type": "set",
-        "field": "3a13-da4b-4d3e-7edc",
-        "value": 0,
-        "conditions": [
-         {
-          "type": "atLeast",
-          "value": 1,
-          "field": "selections",
-          "scope": "root-entry-self",
-          "childId": "c437-91b7-ff52-9a4c",
-          "shared": true,
-          "includeChildSelections": true,
-          "includeChildForces": false,
-          "percentValue": false
-         }
-        ],
-        "conditionGroups": []
-       }
-      ],
+      "constraints": [],
+      "modifiers": [],
       "selectionEntries": [
        {
         "id": "6177-5dc2-661e-8a56",
@@ -7085,6 +7088,17 @@
           "includeChildForces": false,
           "shared": true,
           "percentValue": false
+         },
+         {
+          "id": "dd6f-149c-9de7-5b1e",
+          "field": "selections",
+          "scope": "parent",
+          "value": 1,
+          "type": "min",
+          "includeChildSelections": false,
+          "includeChildForces": false,
+          "shared": true,
+          "percentValue": false
          }
         ],
         "modifiers": [
@@ -7092,6 +7106,25 @@
           "type": "set",
           "field": "hidden",
           "value": true,
+          "conditions": [
+           {
+            "type": "atLeast",
+            "value": 1,
+            "field": "selections",
+            "scope": "root-entry-self",
+            "childId": "c437-91b7-ff52-9a4c",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "percentValue": false
+           }
+          ],
+          "conditionGroups": []
+         },
+         {
+          "type": "set",
+          "field": "dd6f-149c-9de7-5b1e",
+          "value": 0,
           "conditions": [
            {
             "type": "atLeast",
@@ -7638,6 +7671,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "86a6-0ea8-3df6-b306",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -8949,6 +8989,13 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "dfa0-5005-a6f1-e7ea",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -9676,6 +9723,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "09dd-80f8-9df2-7c25",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -18298,27 +18352,7 @@
     ],
     "entryLinks": [],
     "constraints": [],
-    "modifiers": [
-     {
-      "type": "set",
-      "field": "hidden",
-      "value": true,
-      "conditions": [
-       {
-        "type": "atLeast",
-        "value": 1,
-        "field": "selections",
-        "scope": "root-entry-self",
-        "childId": "6177-5dc2-661e-8a56",
-        "shared": true,
-        "includeChildSelections": true,
-        "includeChildForces": false,
-        "percentValue": false
-       }
-      ],
-      "conditionGroups": []
-     }
-    ],
+    "modifiers": [],
     "collective": true
    },
    {

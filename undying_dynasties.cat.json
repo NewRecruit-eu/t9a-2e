@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "5db9-f9a2-afa5-6659",
   "name": "Undying Dynasties",
-  "revision": 330,
+  "revision": 331,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -3858,7 +3858,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "bdf2-8f99-74ed-0e1c",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "35b9-634a-62cd-38ec",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -6310,7 +6325,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "7fa7-5b99-84ed-1d23",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "9a91-54e1-6123-cb1e",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -8574,7 +8604,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "5432-2d24-19c0-0092",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "b67f-1d13-ce3a-0804",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -11776,7 +11821,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "f2a4-556e-0a06-d544",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "34b1-61c5-ef30-d4fa",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],
@@ -14176,7 +14236,22 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "e672-0f79-4922-8839",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "3632-182e-8dea-8e38",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],

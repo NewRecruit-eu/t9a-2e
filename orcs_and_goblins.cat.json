@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "a26d-7e2a-0737-4cad",
   "name": "Orcs and Goblins",
-  "revision": 436,
+  "revision": 437,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -8261,6 +8261,13 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "4a14-9c2f-d62d-bcbf",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -9782,6 +9789,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "87b7-0dca-6dea-f2cc",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -11985,6 +11999,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "7609-ad65-9c51-ff51",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],

@@ -2,7 +2,7 @@
  "gameSystem": {
   "id": "e5de-3ced-995e-8897",
   "name": "The Ninth Age – 2nd Edition",
-  "revision": 1,
+  "revision": 2,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -1673,6 +1673,12 @@
     "id": "cdc7-4961-042e-eb77",
     "name": "Core Unit",
     "comment": "core_unit",
+    "hidden": true
+   },
+   {
+    "id": "5b25-8536-d1dc-4a90",
+    "name": "Elven Horse",
+    "comment": "elvenHorse_mount_unit",
     "hidden": true
    },
    {
@@ -6542,12 +6548,6 @@
       ]
      }
     ]
-   },
-   {
-    "id": "5b25-8536-d1dc-4a90",
-    "name": "Elven Horse",
-    "comment": "elvenHorse_mount_unit",
-    "hidden": true
    },
    {
     "id": "e928-6b0e-53f7-1605",

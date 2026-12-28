@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "0672-e20b-d0df-ff1f",
   "name": "Åsklanders",
-  "revision": 319,
+  "revision": 320,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -2252,7 +2252,29 @@
           "targetId": "2f6c-46a4-e4ee-af98"
          }
         ],
-        "categoryLinks": [],
+        "categoryLinks": [
+         {
+          "id": "8d7a-bfa9-904c-6a17",
+          "name": "Mount",
+          "hidden": true,
+          "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "0d50-5cef-c951-e4bb",
+          "name": "Non Infantry Mount",
+          "hidden": true,
+          "targetId": "ae9c-ed75-27ff-977c",
+          "primary": false
+         },
+         {
+          "id": "f204-cab5-058d-7075",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         }
+        ],
         "selectionEntries": [],
         "selectionEntryGroups": [],
         "entryLinks": [],

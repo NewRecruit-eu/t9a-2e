@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "648b-823a-df27-799c",
   "name": "Hobgoblins",
-  "revision": 345,
+  "revision": 346,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -2034,6 +2034,20 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "eddd-be0c-5025-2b5a",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         },
+         {
+          "id": "c5d8-1a3f-094a-736f",
+          "name": "Large Size",
+          "hidden": true,
+          "targetId": "4fb4-69c1-a8e6-be53",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -3612,6 +3626,20 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "7b2b-684c-9b25-cc36",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         },
+         {
+          "id": "4742-ecf0-123b-8af1",
+          "name": "Large Size",
+          "hidden": true,
+          "targetId": "4fb4-69c1-a8e6-be53",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -3723,6 +3751,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "5376-e863-d831-0340",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
@@ -5071,6 +5106,20 @@
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
           "primary": false
+         },
+         {
+          "id": "cd8d-d1fb-5471-afa0",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
+          "primary": false
+         },
+         {
+          "id": "ab05-19a1-438f-e7aa",
+          "name": "Large Size",
+          "hidden": true,
+          "targetId": "4fb4-69c1-a8e6-be53",
+          "primary": false
          }
         ],
         "selectionEntries": [],
@@ -5182,6 +5231,13 @@
           "name": "Mount",
           "hidden": true,
           "targetId": "d368-25fc-557f-b395",
+          "primary": false
+         },
+         {
+          "id": "c45a-5ee9-2b0c-fde5",
+          "name": "Cavalry",
+          "hidden": true,
+          "targetId": "c018-0c88-bd8e-2896",
           "primary": false
          }
         ],
