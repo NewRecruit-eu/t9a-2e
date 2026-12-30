@@ -2,7 +2,7 @@
  "catalogue": {
   "id": "a26d-7e2a-0737-4cad",
   "name": "Orcs and Goblins",
-  "revision": 437,
+  "revision": 438,
   "battleScribeVersion": "2.03",
   "authorName": "NR t9a->bs converter",
   "library": false,
@@ -12892,27 +12892,7 @@
           "percentValue": false
          }
         ],
-        "modifiers": [
-         {
-          "type": "set",
-          "field": "f4c2-b0c0-c7b3-24c8",
-          "value": 2,
-          "conditions": [
-           {
-            "type": "atLeast",
-            "value": 1,
-            "field": "selections",
-            "scope": "root-entry-self",
-            "childId": "e227-1c5f-84cc-5606",
-            "shared": true,
-            "includeChildSelections": true,
-            "includeChildForces": false,
-            "percentValue": false
-           }
-          ],
-          "conditionGroups": []
-         }
-        ],
+        "modifiers": [],
         "profiles": [],
         "infoLinks": [
          {
@@ -12952,6 +12932,25 @@
             "field": "name",
             "value": "Banner Enchant",
             "conditions": [],
+            "conditionGroups": []
+           },
+           {
+            "type": "set",
+            "field": "c2a3-4b2e-987e-7d65",
+            "value": 2,
+            "conditions": [
+             {
+              "type": "atLeast",
+              "value": 1,
+              "field": "selections",
+              "scope": "root-entry-self",
+              "childId": "e227-1c5f-84cc-5606",
+              "shared": true,
+              "includeChildSelections": true,
+              "includeChildForces": false,
+              "percentValue": false
+             }
+            ],
             "conditionGroups": []
            }
           ],
@@ -13690,27 +13689,7 @@
           "percentValue": false
          }
         ],
-        "modifiers": [
-         {
-          "type": "set",
-          "field": "6aa0-374d-313f-6dac",
-          "value": 2,
-          "conditions": [
-           {
-            "type": "atLeast",
-            "value": 1,
-            "field": "selections",
-            "scope": "root-entry-self",
-            "childId": "e227-1c5f-84cc-5606",
-            "shared": true,
-            "includeChildSelections": true,
-            "includeChildForces": false,
-            "percentValue": false
-           }
-          ],
-          "conditionGroups": []
-         }
-        ],
+        "modifiers": [],
         "profiles": [],
         "infoLinks": [
          {
@@ -13750,6 +13729,25 @@
             "field": "name",
             "value": "Banner Enchant",
             "conditions": [],
+            "conditionGroups": []
+           },
+           {
+            "type": "set",
+            "field": "2f6a-73e2-fe3a-1d8e",
+            "value": 2,
+            "conditions": [
+             {
+              "type": "atLeast",
+              "value": 1,
+              "field": "selections",
+              "scope": "root-entry-self",
+              "childId": "e227-1c5f-84cc-5606",
+              "shared": true,
+              "includeChildSelections": true,
+              "includeChildForces": false,
+              "percentValue": false
+             }
+            ],
             "conditionGroups": []
            }
           ],
@@ -16314,27 +16312,7 @@
           "percentValue": false
          }
         ],
-        "modifiers": [
-         {
-          "type": "set",
-          "field": "5af8-b978-b131-2678",
-          "value": 2,
-          "conditions": [
-           {
-            "type": "atLeast",
-            "value": 1,
-            "field": "selections",
-            "scope": "root-entry-self",
-            "childId": "e227-1c5f-84cc-5606",
-            "shared": true,
-            "includeChildSelections": true,
-            "includeChildForces": false,
-            "percentValue": false
-           }
-          ],
-          "conditionGroups": []
-         }
-        ],
+        "modifiers": [],
         "profiles": [],
         "infoLinks": [
          {
@@ -16374,6 +16352,25 @@
             "field": "name",
             "value": "Banner Enchant",
             "conditions": [],
+            "conditionGroups": []
+           },
+           {
+            "type": "set",
+            "field": "5b28-3a97-c5f4-8301",
+            "value": 2,
+            "conditions": [
+             {
+              "type": "atLeast",
+              "value": 1,
+              "field": "selections",
+              "scope": "root-entry-self",
+              "childId": "e227-1c5f-84cc-5606",
+              "shared": true,
+              "includeChildSelections": true,
+              "includeChildForces": false,
+              "percentValue": false
+             }
+            ],
             "conditionGroups": []
            }
           ],
@@ -17084,27 +17081,7 @@
           "percentValue": false
          }
         ],
-        "modifiers": [
-         {
-          "type": "set",
-          "field": "dfc9-ba64-d1a9-a972",
-          "value": 2,
-          "conditions": [
-           {
-            "type": "atLeast",
-            "value": 1,
-            "field": "selections",
-            "scope": "root-entry-self",
-            "childId": "e227-1c5f-84cc-5606",
-            "shared": true,
-            "includeChildSelections": true,
-            "includeChildForces": false,
-            "percentValue": false
-           }
-          ],
-          "conditionGroups": []
-         }
-        ],
+        "modifiers": [],
         "profiles": [],
         "infoLinks": [
          {
@@ -17144,6 +17121,25 @@
             "field": "name",
             "value": "Banner Enchant",
             "conditions": [],
+            "conditionGroups": []
+           },
+           {
+            "type": "set",
+            "field": "ec7f-803c-ba93-917c",
+            "value": 2,
+            "conditions": [
+             {
+              "type": "atLeast",
+              "value": 1,
+              "field": "selections",
+              "scope": "root-entry-self",
+              "childId": "e227-1c5f-84cc-5606",
+              "shared": true,
+              "includeChildSelections": true,
+              "includeChildForces": false,
+              "percentValue": false
+             }
+            ],
             "conditionGroups": []
            }
           ],
@@ -22683,27 +22679,7 @@
           "percentValue": false
          }
         ],
-        "modifiers": [
-         {
-          "type": "set",
-          "field": "d6c1-f863-b0ef-5239",
-          "value": 2,
-          "conditions": [
-           {
-            "type": "atLeast",
-            "value": 1,
-            "field": "selections",
-            "scope": "root-entry-self",
-            "childId": "e227-1c5f-84cc-5606",
-            "shared": true,
-            "includeChildSelections": true,
-            "includeChildForces": false,
-            "percentValue": false
-           }
-          ],
-          "conditionGroups": []
-         }
-        ],
+        "modifiers": [],
         "profiles": [],
         "infoLinks": [
          {
@@ -22743,6 +22719,25 @@
             "field": "name",
             "value": "Banner Enchant",
             "conditions": [],
+            "conditionGroups": []
+           },
+           {
+            "type": "set",
+            "field": "ab13-7181-5bfe-dc5b",
+            "value": 2,
+            "conditions": [
+             {
+              "type": "atLeast",
+              "value": 1,
+              "field": "selections",
+              "scope": "root-entry-self",
+              "childId": "e227-1c5f-84cc-5606",
+              "shared": true,
+              "includeChildSelections": true,
+              "includeChildForces": false,
+              "percentValue": false
+             }
+            ],
             "conditionGroups": []
            }
           ],
